@@ -1,0 +1,214 @@
+{
+  "Images": [
+    {
+      "Name": "i0",
+      "Description": "",
+      "Path": "images/hpitnet73-9Dec2026",
+      "Width": 61768,
+      "Height": 60931,
+      "MaxLevel": 6
+    }
+  ],
+  "Header": "",
+  "Rotation": 0,
+  "Layout": {
+    "Grid": [
+      [
+        "i0"
+      ]
+    ]
+  },
+  "Stories": [
+    {
+      "Name": "",
+      "Description": "",
+      "Waypoints": [
+      {
+        "Name": "Overview",
+        "Description": "",
+        "Arrows": [],
+        "Overlays": [],
+        "Group": "Overview",
+        "Masks": [],
+        "ActiveMasks": [],
+        "Zoom": 1,
+        "Pan": [
+          0.5,
+          0.5
+        ],
+        "Lensing": {
+          "Group": "H&E",
+          "Rad": 150
+        }
+      }
+    ]
+    }
+  ],
+  "Channels": [
+    {
+      "Rendered": false,
+      "Name": "Hoechst",
+      "Path": "Hoechst_0__Hoechst"
+    },
+    {
+      "Rendered": false,
+      "Name": "AF1",
+      "Path": "AF1_1__AF1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SPP1",
+      "Path": "SPP1_2__SPP1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SMA",
+      "Path": "SMA_6__SMA"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD44v9",
+      "Path": "CD44v9_7__CD44v9"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD8a",
+      "Path": "CD8a_9__CD8a"
+    },
+    {
+      "Rendered": false,
+      "Name": "PD-L1",
+      "Path": "PD-L1_11__PD-L1"
+    },
+    {
+      "Rendered": false,
+      "Name": "Ki-67",
+      "Path": "Ki-67_3__Ki-67"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD163",
+      "Path": "CD163_8__CD163"
+    },
+    {
+      "Rendered": false,
+      "Name": "Granzyme B",
+      "Path": "Granzyme-B_17__Granzyme-B"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD68",
+      "Path": "CD68_15__CD68"
+    },
+    {
+      "Rendered": false,
+      "Name": "B-Catenin",
+      "Path": "B-Catenin_18__B-Catenin"
+    },
+    {
+      "Rendered": false,
+      "Name": "FAP",
+      "Path": "FAP_12__FAP"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD11b",
+      "Path": "CD11b_13__CD11b"
+    },
+    {
+      "Rendered": false,
+      "Name": "PD-1",
+      "Path": "PD-1_14__PD-1"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD45",
+      "Path": "CD45_4__CD45"
+    },
+    {
+        "Rendered": true,
+        "Name": "H&E",
+        "Path": "HE-0_0__HE"
+    }
+  ],
+  "Masks": [],
+  "Groups": [
+    {
+      "Name": "Overview",
+      "Colors": [
+        "0000ff",
+        "ff0000",
+        "ffffff",
+        "00ffff",
+        "00ff00",
+        "ffff00",
+        "f5b907",
+        "0a9728",
+        "ffb07c",
+        "ff00ff",
+        "2d6968",
+        "ff0093",
+        "0090ff",
+        "78771b",
+        "f4cc80",
+        "ff0000"
+      ],
+      "Channels": [
+        "Hoechst",
+        "AF1",
+        "SPP1",
+        "SMA",
+        "CD44v9",
+        "CD8a",
+        "PD-L1",
+        "Ki-67",
+        "CD163",
+        "Granzyme B",
+        "CD68",
+        "B-Catenin",
+        "FAP",
+        "CD11b",
+        "PD-1",
+        "CD45"
+      ],
+      "Descriptions": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+        "Name":"H&E",
+        "Colors": [
+            "000000"
+        ],
+        "Channels": [
+            "H&E"
+        ],
+        "Descriptions": [
+            ""
+        ]
+      }
+  ],
+  "PixelsPerMicron": 3.0769230769230766,
+  "FirstViewport": {
+    "Zoom": 0.6432532347504623,
+    "Pan": [
+      0.5068684249396859,
+      0.49999999999999994
+    ]
+  }
+}
